@@ -2,38 +2,41 @@ import React from "react";
 
 const Contact = () => {
   return (
-    <section id="contact" className="py-20 bg-gradient-to-r from-purple-700 to-blue-600 text-white">
+    <section
+      id="contact"
+      className="py-20 bg-gradient-to-r from-purple-700 to-blue-600 text-white"
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Tiêu đề */}
+        {/* Title */}
         <div className="text-center mb-16 fade-in">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Liên Hệ Với Tôi</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4">Get In Touch</h2>
           <p className="text-blue-100 max-w-2xl mx-auto">
-            Hãy kết nối nếu bạn có dự án thú vị hoặc muốn hợp tác cùng nhau
+            Feel free to reach out if you have an exciting project or want to collaborate.
           </p>
           <div className="w-20 h-1 bg-white mx-auto mt-4"></div>
         </div>
 
-        {/* Nội dung */}
+        {/* Content */}
         <div className="grid md:grid-cols-2 gap-12">
-          {/* Thông tin liên hệ */}
+          {/* Contact Info */}
           <div className="fade-in">
-            <h3 className="text-2xl font-semibold mb-6">Thông tin liên hệ</h3>
+            <h3 className="text-2xl font-semibold mb-6">Contact Information</h3>
             <div className="space-y-4">
               {[
                 {
                   icon: "fas fa-envelope",
                   label: "Email",
-                  value: "thuongminhtg@gmail.com",
+                  value: "huynhvy3102@gmail.com",
                 },
                 {
                   icon: "fas fa-phone",
                   label: "Phone",
-                  value: "038606881",
+                  value: "0384208318",
                 },
                 {
                   icon: "fas fa-map-marker-alt",
                   label: "Location",
-                  value: "TP.HCM, Việt Nam",
+                  value: "Ho Chi Minh City, Vietnam",
                 },
               ].map((item, index) => (
                 <div key={index} className="flex items-center">
@@ -47,19 +50,17 @@ const Contact = () => {
                 </div>
               ))}
             </div>
-
-           
           </div>
 
-          {/* Form liên hệ */}
+          {/* Contact Form */}
           <div className="fade-in">
             <form className="space-y-6" id="contact-form">
               <div>
-                <label className="block text-sm font-semibold mb-2">Họ và tên</label>
+                <label className="block text-sm font-semibold mb-2">Full Name</label>
                 <input
                   type="text"
                   className="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/70 focus:outline-none focus:ring-2 focus:ring-white/50"
-                  placeholder="Nhập tên của bạn"
+                  placeholder="Enter your name"
                   required
                 />
               </div>
@@ -75,11 +76,11 @@ const Contact = () => {
               </div>
 
               <div>
-                <label className="block text-sm font-semibold mb-2">Tin nhắn</label>
+                <label className="block text-sm font-semibold mb-2">Message</label>
                 <textarea
                   rows="5"
                   className="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-white/70 focus:outline-none focus:ring-2 focus:ring-white/50"
-                  placeholder="Viết tin nhắn của bạn..."
+                  placeholder="Write your message..."
                   required
                 ></textarea>
               </div>
@@ -88,7 +89,7 @@ const Contact = () => {
                 type="submit"
                 className="w-full bg-white text-blue-600 py-3 rounded-lg font-semibold hover:bg-gray-100 transition duration-300"
               >
-                Gửi Tin Nhắn
+                Send Message
               </button>
             </form>
           </div>

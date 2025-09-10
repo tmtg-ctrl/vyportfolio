@@ -2,7 +2,8 @@ import React, { useState, useEffect } from "react";
 import avatar from "../../../Assests/avatar.png"; // hoặc dùng ảnh từ public
 
 const Hero = () => {
-const fullText = "Social Media Strategy, Event Planning, Creative Design & Video Editing ";
+  const fullText =
+    "Social Media Strategy, Event Planning, Creative Design & Video Editing ";
 
   const [displayedText, setDisplayedText] = useState("");
   const [index, setIndex] = useState(0);
@@ -20,7 +21,8 @@ const fullText = "Social Media Strategy, Event Planning, Creative Design & Video
   return (
     <section
       id="home"
-        className="bg-gradient-to-b from-[#C471ED] via-[#F64F59] to-[#12C2E9] text-white min-h-screen flex items-center">
+      className="bg-gradient-to-b from-[#C471ED] via-[#F64F59] to-[#12C2E9] text-white min-h-screen flex items-center"
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
         <div className="flex flex-col md:flex-row items-center justify-between gap-10">
           {/* Ảnh bên trái */}
@@ -63,12 +65,11 @@ const fullText = "Social Media Strategy, Event Planning, Creative Design & Video
                 Contact Me
               </a>
               <a
-                href="/CV-HuynhAiTuongVy.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-gradient-to-r from-pink-500 to-purple-500 text-white px-8 py-3 rounded-lg font-semibold transition duration-300 hover:brightness-110 hover:shadow-lg"
+                href="/huynhaituongvycv.pdf"
+                download="HuynhAiTuongVy-CV.pdf"
+                className="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition duration-300 shadow-md flex items-center gap-2"
               >
-                My CV
+                📄 Download CV
               </a>
             </div>
           </div>

@@ -1,11 +1,7 @@
-// navigation Data
 export const navItems = [
-  { title: "Trang chủ", url: "#hero" },
-  { title: "Giới thiệu", url: "#about" },
-  { title: "Dự án", url: "#projects" },
-  { title: "Kỹ năng", url: "#skills" },
-  { title: "Liên hệ", url: "#contact" },
+  { title: "Home", url: "#hero" },
+  { title: "About", url: "#about" },
+  { title: "Projects", url: "#projects" },
+  { title: "Skills", url: "#skills" },
+  { title: "Contact", url: "#contact" },
 ];
-
-
-

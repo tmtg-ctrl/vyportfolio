@@ -7,6 +7,8 @@ import {
   FaVideo,
   FaUsers,
 } from "react-icons/fa";
+
+// Imported images
 import reactImg from "../../../Assests/image/react.png";
 import capcutImg from "../../../Assests/image/Capcut.png";
 import nodeImg from "../../../Assests/image/Nodejs.png";
@@ -23,89 +25,75 @@ import instagramImg from "../../../Assests/image/instagram.png";
 import tiktokImg from "../../../Assests/image/tiktok.png";
 import canvaImg from "../../../Assests/image/canva.png";
 import ggaImg from "../../../Assests/image/gga.png";
+
+// Skill data
 const skills = [
   {
     label: "Social Media",
     icon: <FaFacebookF size={24} />,
     color: "bg-pink-500",
     angle: 270,
-    description: "Quản lý nội dung và tương tác trên các nền tảng xã hội.",
+    description: "Manage content and engagement across social platforms.",
     imageUrl: "https://cdn-icons-png.flaticon.com/512/733/733547.png",
     details: [
-      "Content Writing: Viết nội dung hấp dẫn, phù hợp với từng nền tảng",
-      "PR & SEO: Tối ưu hóa nội dung để tăng khả năng hiển thị",
-      "Social Media Management: Lên lịch, phản hồi, phân tích hiệu suất"
+      "Content Writing: Craft engaging posts tailored to each platform",
+      "PR & SEO: Optimize visibility through strategic messaging",
+      "Social Media Management: Schedule, respond, and analyze performance",
     ],
-    images: [
-      tiktokImg,
-       facebookImg,
-      instagramImg,
-    ]
+    images: [tiktokImg, facebookImg, instagramImg],
   },
   {
     label: "Event Planning",
     icon: <FaCalendarAlt size={24} />,
     color: "bg-purple-500",
     angle: 342,
-    description: "Lập kế hoạch, tổ chức và giám sát các sự kiện từ nhỏ đến lớn.",
+    description: "Plan, organize, and oversee events from concept to execution.",
     imageUrl: "https://cdn-icons-png.flaticon.com/512/2921/2921822.png",
     details: [
-      "Lên ý tưởng và chủ đề sự kiện",
-      "Quản lý ngân sách và nhà cung cấp",
-      "Điều phối nhân sự và lịch trình"
+      "Develop event concepts and themes",
+      "Manage budgets and vendor coordination",
+      "Coordinate staffing and scheduling",
     ],
-    images: [
-      googlesheetsImg,ggaImg
-    ]
+    images: [googlesheetsImg, ggaImg],
   },
   {
     label: "Marketing",
     icon: <FaBullhorn size={24} />,
     color: "bg-green-500",
     angle: 54,
-    description: "Chiến lược quảng bá và phân tích thị trường.",
+    description: "Strategize campaigns and analyze market trends.",
     imageUrl: "https://cdn-icons-png.flaticon.com/512/4140/4140047.png",
     details: [
-      "Xây dựng chiến dịch quảng cáo",
-      "Phân tích hành vi khách hàng",
-      "Tối ưu hóa hiệu suất truyền thông"
+      "Design advertising campaigns",
+      "Analyze customer behavior",
+      "Optimize media performance",
     ],
-    images: [
-  
-    ]
+    images: [],
   },
   {
-    label: "Soft Skill",
+    label: "Soft Skills",
     icon: <FaUserFriends size={24} />,
     color: "bg-yellow-500",
     angle: 126,
-    description: "Kỹ năng giao tiếp và làm việc nhóm.",
+    description: "Enhance communication and collaboration in teams.",
     imageUrl: "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
     details: [
-      "Giao tiếp hiệu quả",
-      "Giải quyết xung đột",
-      "Tư duy phản biện và sáng tạo"
+      "Effective communication",
+      "Conflict resolution",
+      "Critical and creative thinking",
     ],
-    images: [
-       
-    ]
+    images: [],
   },
   {
-    label: "Edit Video",
+    label: "Video Editing",
     icon: <FaVideo size={24} />,
     color: "bg-blue-500",
     angle: 198,
-    description: "Chỉnh sửa video chuyên nghiệp bằng phần mềm hiện đại.",
+    description: "Edit professional videos using modern software tools.",
     imageUrl: "https://cdn-icons-png.flaticon.com/512/2922/2922676.png",
-    details: [
-      "Adobe Premiere Pro",
-      "CapCut",
-      
-    ],
-    images: [
-     cameraImg,capcutImg,prlImg
-    ]
-  }
+    details: ["Adobe Premiere Pro", "CapCut"],
+    images: [cameraImg, capcutImg, prlImg],
+  },
 ];
 
 const radius = 180;
@@ -150,7 +138,7 @@ const PentagonChart = () => {
                 {skill.icon}
                 <p className="text-sm mt-2 font-semibold">{skill.label}</p>
                 <span className="absolute bottom-full mb-2 px-2 py-1 text-xs bg-black text-white rounded opacity-0 group-hover:opacity-100 transition duration-300 whitespace-nowrap">
-                  Ấn vào để xem chi tiết
+                  Click to view details
                 </span>
               </div>
             </div>
@@ -165,7 +153,7 @@ const PentagonChart = () => {
             <button
               className="absolute top-3 right-3 text-gray-500 hover:text-red-500 text-xl font-bold"
               onClick={() => setSelectedSkill(null)}
-              aria-label="Đóng"
+              aria-label="Close"
             >
               ×
             </button>
@@ -173,10 +161,10 @@ const PentagonChart = () => {
             <h3 className="text-2xl font-bold mb-2 text-gray-800">{selectedSkill.label}</h3>
             <p className="text-gray-700 mb-4">{selectedSkill.description}</p>
 
-            {/* Chi tiết kỹ năng */}
+            {/* Skill details */}
             {selectedSkill.details && (
               <div className="mb-4">
-                <h4 className="text-lg font-semibold text-gray-800 mb-2">Chi tiết kỹ năng:</h4>
+                <h4 className="text-lg font-semibold text-gray-800 mb-2">Skill Details:</h4>
                 <ul className="list-disc list-inside text-gray-700 space-y-1 text-sm">
                   {selectedSkill.details.map((detail, idx) => (
                     <li key={idx}>{detail}</li>
@@ -185,25 +173,22 @@ const PentagonChart = () => {
               </div>
             )}
 
-       {/* Nhiệm vụ đã thực hiện */}
-{selectedSkill.images && selectedSkill.images.length > 0 && (
-  <div className="mb-4">
-    <h4 className="text-lg font-semibold text-gray-800 mb-2">Nền tảng:</h4>
-    <div className="flex flex-wrap gap-4 justify-center">
-      {selectedSkill.images.map((imgSrc, idx) => (
-        <img
-          key={idx}
-          src={imgSrc}
-          alt={`${selectedSkill.label} ${idx + 1}`}
-          className="w-[100px] h-[100px] object-contain rounded shadow"
-        />
-      ))}
-    </div>
-  </div>
-)}
-
-            {/* Ảnh đại diện */}
-            
+            {/* Tools & platforms */}
+            {selectedSkill.images && selectedSkill.images.length > 0 && (
+              <div className="mb-4">
+                <h4 className="text-lg font-semibold text-gray-800 mb-2">Tools & Platforms:</h4>
+                <div className="flex flex-wrap gap-4 justify-center">
+                  {selectedSkill.images.map((imgSrc, idx) => (
+                    <img
+                      key={idx}
+                      src={imgSrc}
+                      alt={`${selectedSkill.label} ${idx + 1}`}
+                      className="w-[100px] h-[100px] object-contain rounded shadow"
+                    />
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
         </div>
       )}
