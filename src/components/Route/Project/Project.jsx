@@ -5,7 +5,7 @@ import ProjectPopup from "../../Layout/Popup";
 import PharmacyImg from "../../../Assests/screen/phamacyapp.png";
 import ChatappImg from "../../../Assests/screen/chatapp.png";
 import SmartparkImg from "../../../Assests/screen/imagesmp.png";
-
+import logoImg from "../../../Assests/image/logo.png";
 import product1kImg from "../../../Assests/imageproject/DSC04015.jpg";
 import product2kImg from "../../../Assests/imageproject/DSC04019.jpg";
 import product3kImg from "../../../Assests/imageproject/fashion.png";
@@ -19,114 +19,116 @@ const Projects = () => {
   const [selectedProject, setSelectedProject] = useState(null);
 
   const appProjects = [
+  {
+  id: "icc",
+  type: "socialmedia",
+  title: "DONG NAM PROMOTION JSC",
+  description: "Multi-platform media production and event management at DONG NAM PROMOTION JSC",
+  intro:
+    "A comprehensive communication initiative at DONG NAM PROMOTION JSC, combining event planning, social media strategy, and digital content creation to elevate institutional branding and engagement.",
+  image: logoImg, // thay PharmacyImg bằng ảnh ICC nếu có
+  tags: ["Content Creation", "Event Planning", "TikTok", "Design", "Media Production"],
+  tasks: [
+    'Manage and update content across the company’s websites',
+    'Plan, execute, and monitor SMS marketing campaigns',
+    'Prepare and present comprehensive reports and performance analyses (Show Report)',
+    'Draft, develop, and propose business proposals (Proposals)',
+    'Collaborate with internal departments to coordinate program preparation',
+    'Work with vendors: request quotations, negotiate, and oversee deliverables',
+    'Research, segment, and build customer databases tailored to each program',
+    'Handle logistics preparation to ensure smooth program execution',
+    'Directly coordinate, operate, and supervise program execution',
+    'Oversee on-site implementation, ensuring quality and adherence to timelines',
+    'Produce recap videos highlighting key moments and outcomes of managed programs',
+
+  ],
+  
+},
+
     {
-      id: "pharmacy",
-      type: "development",
-      title: "Pharmacy E-commerce",
-      description: "Dashboard quản lý với React, Chart.js và Redux Toolkit",
-      intro:
-        "Dự án xây dựng hệ thống thương mại điện tử cho hiệu thuốc trên nền tảng web và mobille",
-      image: PharmacyImg,
-      tags: ["React", "Flutter", "Node.js"],
-      tasks: [
-        "Thiết kế giao diện người dùng bằng Figma: bố cục, màu sắc, trải nghiệm người dùng",
-        "Xây dựng ứng dụng mobile bằng Flutter: đăng nhập, tìm kiếm sản phẩm, đặt hàng",
-        "Phát triển server backend với Node.js và Express: xử lý API, xác thực người dùng, quản lý đơn hàng",
-        "Tích hợp Redux Toolkit và Chart.js vào dashboard quản lý hiệu thuốc",
-        "Chỉnh sửa và tối ưu giao diện web với React: responsive, hiệu ứng, cấu trúc component",
-        "Triển khai website lên Vercel và kiểm tra hiệu suất hoạt động",
-      ],
-      demo: "https://nhathuocthanhthuong.vercel.app/",
-      github: {
-        web: "https://github.com/SirenFong/KLTN-Ecommerce",
-        mobile: "https://github.com/tttatata/app_mobi_pharmacy",
-      },
-    },
-    {
-      id: "chatapp",
-      type: "development",
-      title: "Chat App",
-      description: "Ứng dụng tán gẫu với real-time messaging",
-      intro:
-        "Ứng dụng mạng xã hội đơn giản cho phép người dùng đăng nhập, gửi tin nhắn và trò chuyện theo thời gian thực.",
-      image: ChatappImg,
-      tags: ["React", "Firebase", "Socket.io"],
-      tasks: [
-        "Tạo hệ thống đăng nhập bằng Firebase Auth",
-        "Xây dựng giao diện chat realtime bằng React",
-        "Tích hợp Socket.io để xử lý tin nhắn trực tiếp",
-        "Thiết kế responsive cho mobile và desktop",
-      ],
-      github: {
-        mobile: "https://github.com/tttatata/chatapp",
-      },
-    },
-    {
-      id: "smartpark",
-      type: "development",
-      title: "SmartPark",
-      description: "Ứng dụng quản lý bãi giữ xe bằng điện thoại",
-      intro: "Ứng dụng giúp quản lý xe ra vào bãi bằng thẻ nfc ",
-      image: SmartparkImg,
-      tags: ["Flutter", "Firebase"],
-      tasks: [
-        "Thiết kế giao diện người dùng bằng Flutter",
-        "Xây dựng hệ thống đặt chỗ và thanh toán",
-        "Quản lý dữ liệu người dùng bằng Firebase database",
-        "Lưu hình ảnh trên Cloudinary",
-      ],
-      github: {
-        mobile: "https://github.com/tttatata/smartpark.git",
-      },
-    },
+  id: "soc-consulting",
+  type: "socialmedia",
+  title: "S.O.C Consulting Company Limited",
+  description: "Content creation, social media management, and digital campaigns for fashion and education startups",
+  intro:
+    "Worked as a media and content strategist at S.O.C Consulting, supporting startup brands in fashion and education through creative storytelling, digital marketing, and social media growth.",
+  image: "SOCImg", // thay bằng ảnh minh họa nếu có
+  tags: ["Content Writing", "SEO", "TikTok", "Livestream", "Social Media", "PR"],
+  tasks: [
+    "Collaborated with internal teams to develop ideas and proposals based on client briefs",
+    "Wrote PR articles, SEO-optimized blog posts, and engaging social media content for fashion and education startups",
+    "Managed and grew brand social media channels across Facebook, Instagram, and TikTok",
+    "Executed targeted ad campaigns and tracked performance metrics to optimize results",
+    "Produced TikTok content with over 40,000 likes and 5,000+ followers",
+    "Supported livestream production and wrote scripts for video and broadcast content",
+  ],
+  demo: "https://www.tiktok.com/@tttttvvy", // hoặc link dự án nếu có
+  github: null
+}
+,
+   {
+  id: "rita-company",
+  type: "media",
+  title: "RITA Company Limited",
+  description: "Content production, livestream support, and digital marketing execution",
+  intro:
+    "Worked as a media and marketing assistant at RITA Company Limited, contributing to content creation, livestream setup, and campaign execution across social platforms.",
+  image: "RitaImg", // thay bằng ảnh minh họa nếu có
+  tags: ["Content Production", "Livestream", "Video Editing", "Social Media", "Marketing"],
+  tasks: [
+    "Produced digital content including graphics, videos, and promotional materials",
+    "Edited video content for social media and internal communications",
+    "Supported livestream sessions by setting up lighting, sound systems, live corner, and shopping cart integration",
+    "Managed social media platforms by posting articles, reels, and updates",
+    "Implemented marketing plans and initiatives as directed by supervisors",
+    "Tracked and reported performance metrics of deployed campaigns",
+  ],
+  demo: null, // nếu có link TikTok, livestream hoặc landing page thì thêm vào đây
+  github: null
+},
+
+
   ];
 
-  const designProjects = [
-    {
-      id: "branding",
-      type: "design",
-     title: "Design Editing & Print Production",
-      description: "Thiết kế, chỉnh sửa file và in sản phẩm",
-      intro:
-        "Thiết kế chỉnh sửa và tạo các sản phẩm đồ họa phục vụ truyền thông và in ấn.",
-      image: product8kImg,
-      tags: ["Illustrator", "Photoshop", "Typography", "In ấn"],
-      tasks: [
-        "Thiết kế banner và hình ảnh được khách hàng yêu cầu",
-        "Chỉnh sửa file thiết kế bằng Photoshop, Illustrator để đồng bộ phong cách hình ảnh",
-        "Chuẩn hóa kích thước và định dạng file phục vụ in ấn tại Tam Vạn Cát",
-        "Xuất file in theo yêu cầu kỹ thuật: CMYK, DPI cao, định dạng PDF/InDesign",
-        "Kiểm tra bản in thử và tinh chỉnh chi tiết để đảm bảo chất lượng đầu ra",
-      ],
-      gallery: [
-        { src: product7kImg, caption: "Background chương trình" },
-        { src: product8kImg, caption: "Background chương trình" },
-      ],
-    },
-    {
-      id: "branding",
-      type: "design",
-      title: "Chibi Branding",
-      description: "Thiết kế nhận diện cá nhân với Illustrator",
-      intro:
-        "Thiết kế xây dựng bộ nhận diện cá nhân bao gồm logo, màu sắc, font chữ và các yếu tố đồ họa.",
-      image: product6kImg,
-      tags: ["Illustrator", "Photoshop", "Typography"],
-      tasks: [
-        "Chỉnh sửa ảnh bằng Photoshop để đồng bộ phong cách",
-        "Thiết kế nhân vật chibi đại diện cho IUH: tạo dáng, biểu cảm, màu sắc",
-        "Phối hợp với bộ phận truyền thông để đảm bảo tính nhận diện thương hiệu",
-        "Xuất file thiết kế phục vụ in ấn và truyền thông online",
-      ],
-      gallery: [
-        {
-          src: product6kImg,
-          caption: "Nhân vật chibi nam, nữ đại diện sinh viên IUH",
-        },
-      ],
-    },
-  ];
-  const mediaProjects = [
+ 
+  const eventProjects = [
+     {
+  id: "planning",
+  type: "strategy",
+  title: "Campaign Planning & Content Strategy",
+  description: "Multi-channel campaign planning and social media content development",
+  intro:
+    "Led the planning and execution of multi-task campaigns, ensuring strategic alignment with brand goals and audience expectations. Developed content frameworks and maintained consistent brand messaging across platforms.",
+  image: "PlanningImg", // thay bằng ảnh minh họa nếu có
+  tags: ["Campaign Strategy", "Content Planning", "Social Media", "Script Writing", "Brand Communication"],
+  tasks: [
+    "Wrote scripts and detailed plans for multi-task campaigns across digital and offline channels",
+    "Tailored each campaign to meet specific objectives and target audience profiles",
+    "Ensured successful execution by following well-prepared and structured scripts",
+    "Developed social media content calendars and platform-specific strategies",
+    "Maintained consistent and engaging brand communication across all online touchpoints",
+  ],
+  demo: null,
+  github: null
+},{
+  id: "decor",
+  type: "event",
+  title: "DECOR Project Coordination",
+  description: "Interior styling and event setup with cross-functional collaboration",
+  intro:
+    "Worked on decor and styling projects, supporting cross-functional teams in planning, budgeting, and execution. Ensured smooth implementation from concept to completion.",
+  image: "DecorImg", // thay bằng ảnh minh họa nếu có
+  tags: ["Project Coordination", "Decor Setup", "Logistics", "Budgeting", "Procurement"],
+  tasks: [
+    "Collaborated with cross-functional teams to develop cost estimates and project timelines",
+    "Arranged material procurement and coordinated supplier communication",
+    "Prepared quotations and ensured alignment with client expectations",
+    "Supported decor setup for events, including layout planning and visual styling",
+    "Ensured smooth project implementation through detailed planning and on-site coordination",
+  ],
+  demo: null,
+  github: null
+},
     {
   id: "videoediting",
   type: "media",
@@ -148,7 +150,46 @@ const Projects = () => {
     { src: "https://www.youtube.com/embed/plPeTFQFyns", caption: "Video sự kiện 2", type: "video" },
     { src: "https://www.youtube.com/embed/IKnT34TA5KQ", caption: "Video sự kiện 3", type: "video" }
   ]
+},{
+  id: "charity",
+  type: "event",
+  title: "Charity Event Planning & Coordination",
+  description: "Venue scouting, stakeholder liaison, and logistics management for community-driven charity events",
+  intro:
+    "Supported the planning and execution of charity events by coordinating with local stakeholders, managing logistics, and ensuring smooth operations from start to finish.",
+  image: "CharityImg", // thay bằng ảnh minh họa từ sự kiện nếu có
+  tags: ["Event Planning", "Community Engagement", "Logistics", "Budgeting", "Stakeholder Coordination"],
+  tasks: [
+    "Surveyed and evaluated event venues to ensure suitability and accessibility",
+    "Liaised with local stakeholders and authorities to secure permissions and coordinate arrangements",
+    "Planned detailed event timelines and schedules to align with campaign goals",
+    "Managed logistical arrangements including equipment, transportation, and on-site setup",
+    "Estimated and tracked required budgets to ensure cost-effective execution",
+  ],
+  demo: null,
+  github: null
+},{
+  id: "photography",
+  type: "media",
+  title: "Photography & Visual Documentation",
+  description: "Event photography, brand storytelling, and internal media archiving",
+  intro:
+    "Captured impactful moments through photography, supporting brand communication, event coverage, and internal media documentation. Delivered high-quality visuals that enhanced storytelling across platforms.",
+  image: "PhotographyImg", // thay bằng ảnh minh họa nếu có
+  tags: ["Event Photography", "Visual Storytelling", "Media Archiving", "Brand Identity"],
+  tasks: [
+    "Photographed key events, workshops, and ceremonies for institutional and promotional use",
+    "Created visual assets that aligned with brand identity and campaign goals",
+    "Captured candid and staged shots to support storytelling across social media and internal channels",
+    "Edited and curated photo collections for publication and archival purposes",
+    "Collaborated with media teams to ensure consistent visual tone and quality",
+    "Maintained organized archives of media assets for future reuse and reference",
+  ],
+  demo: null, // nếu có album ảnh hoặc Behance link thì thêm vào đây
+  github: null
 },
+
+
     {
       id: "photography",
       type: "media",
@@ -254,8 +295,8 @@ const Projects = () => {
 
         {/* Các nhóm dự án */}
         {renderSection("Phát triển ứng dụng", appProjects)}
-        {renderSection("Thiết kế", designProjects)}
-        {renderSection("Media", mediaProjects)}
+     
+        {renderSection("Media", eventProjects)}
 
         <div className="text-center mt-12">
           <a
